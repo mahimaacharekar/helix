@@ -1,0 +1,43 @@
+{
+  "json_structure": {
+    "core_question": "What is attention?",
+    "branches": [
+      {
+        "name": "Theoretical Foundations",
+        "items": [
+          "Transformer architecture is great, it uses self-attention to compute relevance between tokens."
+        ],
+        "id": 1
+      },
+      {
+        "name": "Empirical Evidence",
+        "items": [
+          "Bert is bidirectional, it outperforms baselines on 11 tasks."
+        ],
+        "id": 2
+      },
+      {
+        "name": "Competing Perspectives",
+        "items": [
+          "Some say attention weights are not explanations, we still do not know if attention scales forever."
+        ],
+        "id": 3
+      },
+      {
+        "name": "Research Gaps",
+        "items": [
+          "We still do not know if attention scales forever."
+        ],
+        "id": 4
+      },
+      {
+        "name": "Future Directions",
+        "items": [
+          "In addition to Bert, Transformer models are being compared with GPT-3."
+        ],
+        "id": 5
+      }
+    ]
+  },
+  "mermaid_chart": "mindmap\n  root((\"What is attention?\"))\n    Theoretical Foundations\n      Transformer architecture is great, it uses self attention to\n    Empirical Evidence\n      Bert is bidirectional, it outperforms baselines on 11 tasks.\n    Competing Perspectives\n      Some say attention weights are not explanations, we still do\n    Research Gaps\n      We still do not know if attention scales forever.\n    Future Directions\n      In addition to Bert, Transformer models are being compared w"
+}

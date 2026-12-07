@@ -1,0 +1,7 @@
+# Helix runtime data
+backend/data/*.bin
+backend/data/*.pkl
+__pycache__/
+*.pyc
+venv/
+node_modules/

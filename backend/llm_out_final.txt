@@ -1,0 +1,43 @@
+{
+  "json_structure": {
+    "core_question": "What is attention?",
+    "branches": [
+      {
+        "id": 1,
+        "name": "Theoretical Foundations",
+        "items": [
+          "Insufficient evidence in provided sources."
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Empirical Evidence",
+        "items": [
+          "Insufficient evidence in provided sources."
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Competing Perspectives",
+        "items": [
+          "Insufficient evidence in provided sources."
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Research Gaps",
+        "items": [
+          "Insufficient evidence in provided sources."
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Future Directions",
+        "items": [
+          "Insufficient evidence in provided sources."
+        ]
+      }
+    ]
+  },
+  "mermaid_chart": "mindmap\n  root((\"What is attention?\"))\n    Theoretical Foundations\n      Insufficient evidence in provided sources.\n    Empirical Evidence\n      Insufficient evidence in provided sources.\n    Competing Perspectives\n      Insufficient evidence in provided sources.\n    Research Gaps\n      Insufficient evidence in provided sources.\n    Future Directions\n      Insufficient evidence in provided sources."
+}

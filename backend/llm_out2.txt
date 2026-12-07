@@ -1,0 +1,27 @@
+```json
+{
+  "core_question": "What is attention?",
+  "branches": [
+    {
+      "name": "Theoretical Foundations",
+      "items": "Transformer architecture is great, it uses self-attention to compute relevance between tokens. BERT is bidirectional, outperforming baselines on 11 tasks. Attention interpretability is questioned; some say attention weights are not explanations. We still do not know if attention scales forever."
+    },
+    {
+      "name": "Empirical Evidence",
+      "items": "Paper 1: Theoretical foundations explain that Transformer architecture, BERT, and attention are significant in natural language processing (NLP). Paper 2: Empirical evidence shows that BERT outperforms baselines on 11 tasks, demonstrating its effectiveness. Paper 3: This paper does not provide empirical evidence, but the authors state that the question of interpretability of attention remains a gap."
+    },
+    {
+      "name": "Competing Perspectives",
+      "items": "Some argue that attention is not the answer to all natural language processing tasks, while others assert that attention is necessary. The authors also discuss the role of attention in various NLP applications."
+    },
+    {
+      "name": "Research Gaps",
+      "items": "The authors argue that attention is not a unifying factor across all NLP tasks and that there are gaps in the field. The need for more research in this area is discussed."
+    },
+    {
+      "name": "Future Directions",
+      "items": "Future directions for NLP research involve exploring how attention scales and how it affects language understanding and generation. The authors suggest that future research could focus on improving model interpretability and more robust architectures."
+    }
+  ]
+}
+```

@@ -1,5 +1,8 @@
 fastapi
-uvicorn
+uvicorn[standard]
 httpx
 pydantic
 requests
+sentence-transformers
+faiss-cpu
+numpy

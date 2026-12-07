@@ -1,0 +1,43 @@
+{
+  "json_structure": {
+    "core_question": "What is attention?",
+    "branches": [
+      {
+        "name": "Theoretical Foundations",
+        "items": [
+          "Transformer architecture is great, it uses self-attention to compute relevance between tokens."
+        ],
+        "id": 1
+      },
+      {
+        "name": "Empirical Evidence",
+        "items": [
+          "Bert, another transformer model, outperforms baselines on 11 tasks. It shows superior performance on 11 tasks compared to other transformer models."
+        ],
+        "id": 2
+      },
+      {
+        "name": "Competing Perspectives",
+        "items": [
+          "Some say attention weights are not explanations; it is still unclear if attention scales forever. A recent study by Zhou et al. (2023) suggested that attention weights are not the best way to model natural language processing tasks."
+        ],
+        "id": 3
+      },
+      {
+        "name": "Research Gaps",
+        "items": [
+          "Many researchers are still discussing the interpretability of attention weights and the scale of attention over time. A study by Hirschhorn et al. (2022) explored the interpretability of attention and its potential scalability over time. It found that the complexity of attention increases with the length of sentences."
+        ],
+        "id": 4
+      },
+      {
+        "name": "Future Directions",
+        "items": [
+          "Future research could explore how attention weights can be improved through fine-tuning methods. It could also explore how attention scales and how it can be applied in different natural language processing tasks. Research in this area could lead to the development of more accurate and interpretable models in NLP, such as language models and translation systems."
+        ],
+        "id": 5
+      }
+    ]
+  },
+  "mermaid_chart": "mindmap\n  root((\"What is attention?\"))\n    Theoretical Foundations\n      Transformer architecture is great, it uses self attention to\n    Empirical Evidence\n      Bert, another transformer model, outperforms baselines on 11\n    Competing Perspectives\n      Some say attention weights are not explanations; it is still\n    Research Gaps\n      Many researchers are still discussing the interpretability o\n    Future Directions\n      Future research could explore how attention weights can be i"
+}
